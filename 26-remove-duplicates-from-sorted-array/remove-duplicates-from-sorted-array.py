@@ -6,7 +6,7 @@ class Solution(object):
         """
         n = len(nums)
         i=0
-        j=i+1
+        j=1
         unique = 1
         while j<n:
             if nums[i] == nums[j]:
